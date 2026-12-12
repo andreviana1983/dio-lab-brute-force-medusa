@@ -43,28 +43,7 @@ Principais serviços identificados relevantes para o desafio:
 
 📂 Estrutura do Repositório
 
-.
-├── README.md
-├── wordlists/
-│   ├── users.txt
-│   └── passwords.txt
-└── images/
-    ├── escaneamento-com-nmap.jpg
-    ├── pastas-do-projeto-e-wordlists.jpg
-    ├── medusa-ataque-ftp-resultado-1.jpg
-    ├── medusa-ataque-ftp-resultado-2.jpg
-    ├── medusa-ataque-ftp-resultado-3.jpg
-    ├── medusa-ataque-ftp-resultado-4.jpg
-    ├── dvwa-tela-de-login.jpg
-    ├── dvwa-pagina-inicial.jpg
-    ├── dvwa-nivel-de-seguranca-low.jpg
-    ├── phpsessid.jpg
-    ├── medusa-ataque-dvwa-resultado-1.jpg
-    ├── medusa-ataque-dvwa-resultado-2.jpg
-    ├── medusa-ataque-dvwa-resultado-3.jpg
-    ├── medusa-ataque-smb-password-spraying-resultado.jpg
-    ├── validacao-smbclient-resultado-1.jpg
-    └── validacao-smbclient-resultado-2.jpg
+<img width="2304" height="1728" alt="Gemini_Generated_Image_ws68brws68brws68" src="https://github.com/user-attachments/assets/a9e15542-1132-462e-a44b-66bad2280037" />
 
 
 Wordlists Utilizadas
